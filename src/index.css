@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+* {
+  font-family: "Manrope", sans-serif;
+}
+
+@theme {
+  /* Background */
+  --color-bg: #faf7f5;
+  --color-secondaryBg: #dc493f;
+
+  /* Card */
+  --color-card: #fafafa;
+
+  /* Brand / Actions */
+  --color-brand: #dc493f;
+  --color-brandHover: #c63f36;
+
+  /* Active Text */
+
+  --color-activeText: #0d6766;
+
+  /* Text */
+  --color-heading: #2e2e2e;
+  --color-body: #69635f;
+
+  /* Decorative */
+  --color-decorative: #e5807a;
+
+  /* Borders */
+  --color-border: #949392;
+
+  /* Active */
+  --color-taskActiveBg: #e6f4f3;
+  --color-taskActiveBorder: #0d6766;
+  --color-taskActiveText: #0d6766;
+
+  /* Pending */
+  --color-taskPendingBg: #fff4e5;
+  --color-taskPendingBorder: #e6a23c;
+  --color-taskPendingText: #a56a00;
+
+  /* Completed */
+  --color-taskCompletedBg: #eaf7ee;
+  --color-taskCompletedBorder: #3ba55d;
+  --color-taskCompletedText: #2f7a46;
+}
